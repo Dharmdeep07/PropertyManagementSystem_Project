@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\final-project\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|d:\\final-project\\webapplication1\\webapplication1\\aboutus.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\aboutus.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|D:\\final-project\\WebApplication1\\webapplication1\\admin\\viewfeedback.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\admin\\viewfeedback.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|D:\\final-project\\WebApplication1\\webapplication1\\admin\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\admin\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.ContactUs.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.feedback.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|D:\\final-project\\WebApplication1\\webapplication1\\admin\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\admin\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.Admin.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|D:\\final-project\\WebApplication1\\webapplication1\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{81676124-6F61-42CA-B900-4B5270B4BC46}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.properties.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ViewFeedback.aspx",
+              "DocumentMoniker": "D:\\final-project\\WebApplication1\\WebApplication1\\admin\\ViewFeedback.aspx",
+              "RelativeDocumentMoniker": "WebApplication1\\admin\\ViewFeedback.aspx",
+              "ToolTip": "D:\\final-project\\WebApplication1\\WebApplication1\\admin\\ViewFeedback.aspx",
+              "RelativeToolTip": "WebApplication1\\admin\\ViewFeedback.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-22T19:01:17.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.feedback.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.feedback.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.feedback.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-22T18:57:38.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "admin.css",
+              "DocumentMoniker": "D:\\final-project\\WebApplication1\\WebApplication1\\admin\\admin.css",
+              "RelativeDocumentMoniker": "WebApplication1\\admin\\admin.css",
+              "ToolTip": "D:\\final-project\\WebApplication1\\WebApplication1\\admin\\admin.css",
+              "RelativeToolTip": "WebApplication1\\admin\\admin.css",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwDEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-22T18:48:23.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "aboutUs.aspx",
+              "DocumentMoniker": "D:\\final-project\\WebApplication1\\WebApplication1\\aboutUs.aspx",
+              "RelativeDocumentMoniker": "WebApplication1\\aboutUs.aspx",
+              "ToolTip": "D:\\final-project\\WebApplication1\\WebApplication1\\aboutUs.aspx",
+              "RelativeToolTip": "WebApplication1\\aboutUs.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-22T18:17:13.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbo.ContactUs.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.ContactUs.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.ContactUs.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-22T18:57:58.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dashboard.aspx",
+              "DocumentMoniker": "D:\\final-project\\WebApplication1\\WebApplication1\\admin\\dashboard.aspx",
+              "RelativeDocumentMoniker": "WebApplication1\\admin\\dashboard.aspx",
+              "ToolTip": "D:\\final-project\\WebApplication1\\WebApplication1\\admin\\dashboard.aspx",
+              "RelativeToolTip": "WebApplication1\\admin\\dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-22T18:47:21.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dbo.Admin.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.Admin.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.Admin.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-22T18:45:40.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "dbo.properties.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.properties.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__FINAL_PROJECT_WEBAPPLICATION1_WEBAPPLICATION1_APP_DATA_DATABASE1.MDF/True/SqlTable/dbo.properties.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-22T17:59:48.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "home.aspx",
+              "DocumentMoniker": "D:\\final-project\\WebApplication1\\WebApplication1\\home.aspx",
+              "RelativeDocumentMoniker": "WebApplication1\\home.aspx",
+              "ToolTip": "D:\\final-project\\WebApplication1\\WebApplication1\\home.aspx",
+              "RelativeToolTip": "WebApplication1\\home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-22T17:36:22.441Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

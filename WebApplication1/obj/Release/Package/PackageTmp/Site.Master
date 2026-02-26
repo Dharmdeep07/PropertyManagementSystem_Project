@@ -1,0 +1,62 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="WebApplication1.Site" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>BuyRentGo | Premium Real Estate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="main.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form2" runat="server">
+        <header class="main-header">
+            <nav class="nav-container">
+                <div class="logo">BuyRent<span>Go</span></div>
+                
+               
+                    
+             
+                <ul class="nav-links">
+                    <%if (Session["AdminUser"] != null)
+                        {  %>
+                          <li><a href="dashboard.aspx">Dashboard</a></li>
+                          <li><a href="ViewFeedback.aspx">Feedbacks</a></li>  
+                    <%} %>
+                    <% else if (Session["UserRole"] != null && Session["UserRole"].ToString().ToLower() == "seller")
+                        {%>
+                        <li><a href="sellerhome.aspx">My Dashboard</a></li>
+                        <li><a href="addProperty.aspx">Add Listing</a></li>
+                        <li><a href="/aboutUs.aspx">Our Story</a></li>
+                        <li><a href="/ContactUs.aspx">Contact Us</a></li>
+                    <%}
+                        else
+                        {  %>
+                         <li><a href="Home.aspx">Home</a></li>
+                         <li><a href="Properties.aspx">Properties</a></li>
+                         <li><a href="aboutUs.aspx">Our Story</a></li>
+                         <li><a href="ContactUs.aspx">Contact Us</a></li>                       
+                    <% } %>
+                </ul>
+                <div class="auth-buttons">
+                    
+                    <asp:LinkButton ID="btnLogout" runat="server" OnClick="btnLogout_Click" CssClass="btn-logout">Logout</asp:LinkButton>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+        </main>
+
+        <footer class="main-footer">
+            <div class="footer-content">
+                <p>&copy; 2026 BuyRentGo. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">FB</a> <a href="#">IG</a> <a href="#">TW</a>
+                </div>
+            </div>
+        </footer>
+    </form>
+</body>
+</html>
